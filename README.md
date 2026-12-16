@@ -2,7 +2,7 @@
 
 Build spreadsheets others can trust and maintain. Use when modelling finances, trackers, reports or inheriting a workbook nobody understands. Covers inputs, calculations and outputs separated and labelled; one formula pattern per column; no hidden hardcodes inside formulas; named ranges for key assumptions. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/clean-sheets
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -23,9 +21,9 @@ A spreadsheet is software with worse tooling. Treat it that way.
 
 1. Inputs, calculations and outputs separated and labelled.
 2. One formula pattern per column.
-3. no hidden hardcodes inside formulas.
+3. No hidden hardcodes inside formulas.
 4. Named ranges for key assumptions.
-5. sources and dates noted.
+5. Sources and dates noted.
 6. Checks row: totals reconcile, errors flagged visibly.
 7. Version and change log for shared models.
 
@@ -48,7 +46,7 @@ Use clean-sheets when modelling finances, trackers, reports or inheriting a work
 
 **Who:** Anyone doing this work with an AI agent, especially when modelling finances, trackers, reports or inheriting a workbook nobody understands, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 14 method steps below in order, starting with: Inputs, calculations and outputs separated and labelled. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Inputs, calculations and outputs separated and labelled. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when modelling finances, trackers, reports or inheriting a workbook nobody understands. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -69,31 +67,31 @@ Read it top to bottom. Each box in clean sheets must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are modelling finances, trackers, reports or inheriting a workbook nobody understands. A careful run:
 
-1. Inputs, calculations and outputs separated and labelled.
-2. One formula pattern per column.
-3. no hidden hardcodes inside formulas.
-4. Named ranges for key assumptions.
-5. sources and dates noted.
-6. Checks row: totals reconcile, errors flagged visibly.
-7. Version and change log for shared models.
+1. Inputs, calculations and outputs separated and labelled.. Evidence noted before moving on.
+2. One formula pattern per column.. Evidence noted before moving on.
+3. No hidden hardcodes inside formulas.. Evidence noted before moving on.
+4. Named ranges for key assumptions.. Evidence noted before moving on.
+5. Sources and dates noted.. Evidence noted before moving on.
+6. Checks row: totals reconcile, errors flagged visibly.. Evidence noted before moving on.
+7. Version and change log for shared models.. Evidence noted before moving on.
 
-The output is the clean sheets result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the clean-sheets result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Colour is not documentation.
-- If only you understand it, it is a liability.
-- Teach the reflex: separated, consistent, checked.
+- Ignoring this rule: colour is not documentation.
+- Ignoring this rule: if only you understand it, it is a liability.
+- Ignoring this rule: teach the reflex: separated, consistent, checked.
 
 ## Finish checklist
 
 - [ ] Inputs calculations and outputs separated
 - [ ] One formula pattern per column
-- [ ] no hidden hardcodes inside formulas
+- [ ] No hidden hardcodes inside formulas
 - [ ] Named ranges for key assumptions
-- [ ] sources and dates noted
+- [ ] Sources and dates noted
 - [ ] Checks row
 - [ ] Version and change log for shared models
 - [ ] Result verified against the original request, not against effort spent
@@ -104,13 +102,13 @@ The output is the clean sheets result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 14. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 17. Description length: 521 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 520 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for clean sheets: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -135,9 +133,9 @@ You get at the end: the clean sheets work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- Colour is not documentation.
-- If only you understand it, it is a liability.
-- Teach the reflex: separated, consistent, checked.
+- Rushing past step 1 (inputs, calculations and outputs separated and labelled.) because the output already looks finished.
+- Rushing past step 2 (one formula pattern per column.) because the output already looks finished.
+- Rushing past step 3 (no hidden hardcodes inside formulas.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -155,10 +153,6 @@ Stop before the damage spreads. For clean-sheets, first protect what cannot be r
 
 Pair clean-sheets with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
